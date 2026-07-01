@@ -1,0 +1,6 @@
+{
+  "pose": "MediaPipe Pose via local npm vendor files",
+  "objects": "TensorFlow.js COCO-SSD optional local cached model or package default model",
+  "runtime": "Browser, no API keys, no backend for inference",
+  "accuracy_note": "Real-world accuracy depends on lighting, camera angle, distance, visible body parts and model availability. The repo does not fake accuracy claims."
+}

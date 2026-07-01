@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620">
+  <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#6ee7ff"/><stop offset="1" stop-color="#9b7cff"/></linearGradient><filter id="shadow"><feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#000" flood-opacity=".35"/></filter></defs>
+  <rect width="900" height="620" rx="42" fill="#08101e"/>
+  <circle cx="198" cy="152" r="160" fill="#6ee7ff" opacity=".10"/>
+  <circle cx="654" cy="430" r="190" fill="#9b7cff" opacity=".12"/>
+  <rect x="90" y="72" width="720" height="476" rx="34" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.18)" filter="url(#shadow)"/>
+  <rect x="126" y="108" width="648" height="60" rx="18" fill="rgba(255,255,255,.08)"/>
+  <circle cx="160" cy="138" r="10" fill="#fb7185"/><circle cx="192" cy="138" r="10" fill="#facc15"/><circle cx="224" cy="138" r="10" fill="#4ade80"/>
+  <g transform="translate(0,10)">
+    <rect x="170" y="210" width="220" height="270" rx="26" fill="rgba(110,231,255,.08)" stroke="#6ee7ff" stroke-width="6"/>
+    <circle cx="280" cy="258" r="34" fill="none" stroke="#6ee7ff" stroke-width="8"/>
+    <path d="M280 292v78M228 326h104M228 326l-28 72M332 326l38 66M280 370l-52 96M280 370l58 96" fill="none" stroke="#facc15" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M280 292v78M228 326h104M280 370l-52 96M280 370l58 96" fill="none" stroke="#4ade80" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g>
+    <rect x="462" y="220" width="252" height="58" rx="18" fill="rgba(255,255,255,.09)" stroke="rgba(255,255,255,.16)"/>
+    <rect x="462" y="304" width="252" height="58" rx="18" fill="rgba(255,255,255,.09)" stroke="rgba(255,255,255,.16)"/>
+    <rect x="462" y="388" width="252" height="58" rx="18" fill="rgba(255,255,255,.09)" stroke="rgba(255,255,255,.16)"/>
+    <rect x="484" y="240" width="94" height="18" rx="9" fill="url(#g)"/><rect x="484" y="324" width="150" height="18" rx="9" fill="url(#g)"/><rect x="484" y="408" width="122" height="18" rx="9" fill="url(#g)"/>
+  </g>
+  <text x="450" y="535" fill="#eaf2ff" font-family="Inter,Arial" font-size="34" font-weight="800" text-anchor="middle">Mobile Camera</text>
+</svg>

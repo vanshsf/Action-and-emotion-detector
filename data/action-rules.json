@@ -1,0 +1,26 @@
+{
+  "version": "2.0",
+  "engine": "Vision of Vansh realtime pose rule engine",
+  "minimum_pose_visibility": 0.45,
+  "temporal_window_frames": 28,
+  "smoothing": "median confidence + majority vote + sticky label release",
+  "priority_actions": [
+    "no_person",
+    "stand",
+    "sit",
+    "wave",
+    "clap",
+    "punch",
+    "kick",
+    "squat",
+    "bend",
+    "dance",
+    "jump",
+    "push_up",
+    "phone_call",
+    "read",
+    "watching_tv",
+    "sleep"
+  ],
+  "sync_model": "canvas uses video.videoWidth/video.videoHeight and mirrors with the video layer to prevent overlay drift"
+}

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calibrated Live Analyzer | Vision of Vansh</title>
+  <meta name="description" content="Local action, object and expression recognition workbench with calibrated camera framing and synced overlays." />
+  <link rel="icon" href="/assets/brand/favicon.svg" />
+  <script type="module" crossorigin src="/assets/app-DUFL_hoL.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/app-swyoKNLZ.css">
+  <link rel="stylesheet" crossorigin href="/assets/global-CIplNkSn.css">
+</head>
+<body class="analyzer-body calibrated-body">
+  <header class="topbar analyzer-topbar">
+    <a class="brand-lockup" href="/index.html" aria-label="Vision of Vansh home">
+      <img src="/assets/brand/logo.svg" alt="Vision of Vansh logo" />
+      <span>Vision of Vansh <small>Calibrated</small></span>
+    </a>
+    <nav class="topnav"><a href="/index.html">Home</a><a href="/about.html">Engineering</a><a href="/docs/MOBILE_TESTING.md">Mobile setup</a></nav>
+    <div class="runtime-chip"><span class="pulse-dot"></span><span id="runtimeText">Local runtime</span></div>
+  </header>
+
+  <main class="analyzer-shell calibrated-shell">
+    <section class="command-hero">
+      <div class="hero-copy">
+        <p class="section-kicker">Calibrated recognition console</p>
+        <h1>Action, object and expression judgement without random guessing.</h1>
+        <p>This version is intentionally stricter: it locks a label only when body geometry, motion history, object context, face expression and framing quality are strong enough. Close calls stay <b>Uncertain</b>.</p>
+      </div>
+      <div class="calibration-summary">
+        <div><span>Pose</span><strong id="poseStatus">Not loaded</strong></div>
+        <div><span>Objects</span><strong id="objectStatus">Not loaded</strong></div>
+        <div><span>Face</span><strong id="faceStatus">Not loaded</strong></div>
+        <div><span>Distance</span><strong id="distanceText">Waiting</strong></div>
+      </div>
+    </section>
+
+    <section class="workbench-grid">
+      <section class="camera-workbench">
+        <div class="workbench-toolbar">
+          <div>
+            <p class="section-kicker">Live camera</p>
+            <h2>Synced video overlay</h2>
+          </div>
+          <div class="toolbar-status"><span id="syncStatus">Waiting</span><b id="overlayStatus">Idle</b></div>
+        </div>
+
+        <div id="videoStage" class="video-stage calibrated-stage">
+          <video id="video" playsinline muted autoplay></video>
+          <canvas id="overlay"></canvas>
+          <div id="emptyState" class="empty-state calibrated-empty">
+            <div class="empty-layout">
+              <img src="/assets/gallery/technical-06.png" alt="camera calibration illustration" />
+              <div>
+                <p class="section-kicker">Camera offline</p>
+                <h2>Start camera. Then frame full body before judging accuracy.</h2>
+                <p>Best distance: 1.5–2.5 metres. If the app says too close, move back until feet, knees, hips, hands and face are inside the view.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="telemetry-strip calibrated-strip">
+          <div><span>Resolution</span><strong id="resolutionText">—</strong></div>
+          <div><span>FPS</span><strong id="fpsText">0</strong></div>
+          <div><span>Latency</span><strong id="latencyText">—</strong></div>
+          <div><span>Person</span><strong id="personStatus">No person</strong></div>
+          <div><span>Camera</span><strong id="cameraMode">Off</strong></div>
+          <div><span>Mirror</span><strong id="mirrorStatus">Off</strong></div>
+          <div><span>Framing</span><strong id="framingText">0%</strong></div>
+        </div>
+      </section>
+
+      <aside class="operator-panel">
+        <section class="panel-card controls-panel">
+          <div class="card-head compact"><div><p class="section-kicker">Controls</p><h2>Run and calibrate</h2></div></div>
+          <div class="control-grid">
+            <button id="startBtn" class="primary action-button">Start camera</button>
+            <button id="stopBtn">Stop</button>
+            <button id="switchBtn">Switch camera</button>
+            <button id="snapshotBtn">Save snapshot</button>
+            <button id="logBtn">Download log</button>
+            <button id="resetBtn">Reset judgement</button>
+          </div>
+          <div class="toggle-row">
+            <button id="skeletonBtn" aria-pressed="true">Skeleton on</button>
+            <button id="boxBtn" aria-pressed="true">Boxes on</button>
+            <button id="gridBtn" aria-pressed="false">Grid off</button>
+          </div>
+          <label class="field-label" for="focusAction">Focus action for testing</label>
+          <select id="focusAction" class="focus-select"><option value="auto">Auto</option></select>
+          <label class="field-label" for="strictnessRange">Precision strictness <b id="strictnessValue">78%</b></label>
+          <input id="strictnessRange" class="strictness-range" type="range" min="45" max="95" value="78" />
+          <div class="message-card" id="messagePanel"><strong>Ready</strong><p id="messageText">Models are loading. Use stand, sit, wave, punch, kick, jump, push-up and object tests after calibration.</p></div>
+        </section>
+
+        <section class="panel-card decision-panel">
+          <div class="card-head compact"><div><p class="section-kicker">Action judgement</p><h2 id="actionName">Waiting</h2></div><span id="stabilityText" class="state-badge idle">Idle</span></div>
+          <div class="confidence-meter"><div id="confidenceFill"></div></div>
+          <div class="confidence-label"><span id="confidenceText">0%</span><span>smoothed confidence</span></div>
+          <p class="panel-help">Action labels now require consistent evidence for multiple frames. This reduces stand/sit/wave/punch/dance confusion.</p>
+        </section>
+
+        <section class="panel-card expression-panel">
+          <div class="card-head compact"><div><p class="section-kicker">Expression column</p><h2 id="expressionName">Waiting</h2></div><span id="expressionStatus" class="state-badge idle">Idle</span></div>
+          <div class="confidence-meter expression"><div id="expressionFill"></div></div>
+          <div class="confidence-label"><span id="expressionConfidenceText">0%</span><span>face confidence</span></div>
+          <div id="expressionCueList" class="cue-list compact-cues"><span>Face optional</span><span>Keep mouth visible</span></div>
+        </section>
+      </aside>
+    </section>
+
+    <section class="metrics-grid">
+      <section class="panel-card quality-panel">
+        <div class="card-head compact"><div><p class="section-kicker">Frame quality</p><h2 id="qualitySummaryText">Waiting</h2></div></div>
+        <div class="quality-stack four">
+          <div class="quality-row"><span>Visibility</span><div class="quality-track"><i id="visibilityFill"></i></div><strong id="visibilityText">0%</strong></div>
+          <div class="quality-row"><span>Lighting</span><div class="quality-track"><i id="lightingFill"></i></div><strong id="lightingText">0%</strong></div>
+          <div class="quality-row"><span>Stability</span><div class="quality-track"><i id="stabilityFill"></i></div><strong id="qualityStabilityText">0%</strong></div>
+          <div class="quality-row"><span>Framing</span><div class="quality-track"><i id="framingFill"></i></div><strong id="framingValueText">0%</strong></div>
+        </div>
+      </section>
+
+      <section class="panel-card candidate-card">
+        <div class="card-head compact"><div><p class="section-kicker">Decision evidence</p><h2>Top candidates</h2></div></div>
+        <div id="candidateList" class="candidate-list"><p class="muted">No candidates yet.</p></div>
+        <div id="cueList" class="cue-list"><span>Waiting for pose</span><span>Object context optional</span></div>
+      </section>
+
+      <section class="panel-card object-card">
+        <div class="card-head compact"><div><p class="section-kicker">Object column</p><h2>Scene objects</h2></div></div>
+        <div id="objectList" class="object-list"><p class="muted">No objects detected yet.</p></div>
+      </section>
+
+      <section class="panel-card history-card">
+        <div class="card-head compact"><div><p class="section-kicker">Timeline</p><h2>Locked actions</h2></div></div>
+        <ol id="historyList" class="history-list"><li><span>No action logged yet</span><time>—</time></li></ol>
+      </section>
+    </section>
+  </main>
+
+</body>
+</html>

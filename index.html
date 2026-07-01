@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vision of Vansh | Calibrated Action + Object + Expression Recognition</title>
+  <meta name="description" content="A polished local computer-vision workbench for real-time action recognition, object detection, pose overlays and mobile camera testing." />
+  <link rel="icon" href="/assets/brand/favicon.svg" />
+  <link rel="stylesheet" href="/styles/global.css" />
+  <link rel="stylesheet" href="/styles/landing.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand-lockup" href="/index.html"><img src="/assets/brand/logo.svg" alt="Vision of Vansh logo" /><span>Vision of Vansh<small>Calibrated AI Workbench</small></span></a>
+    <nav class="topnav"><a href="/app.html">Open detector</a><a href="/about.html">Engineering</a><a href="/docs/SETUP.md">Setup</a><a href="/docs/MOBILE_TESTING.md">Mobile</a></nav>
+    <a class="btn primary small" href="/app.html">Start camera</a>
+  </header>
+
+  <main>
+    <section class="hero shell">
+      <div class="hero-grid">
+        <div>
+          <p class="section-kicker">Local browser AI • no API keys • real camera input</p>
+          <h1>A serious vision workbench for actions, people and objects.</h1>
+          <p class="lead">A polished real-time recognition repo with MediaPipe Pose, TensorFlow.js object detection, coordinate-locked overlays, confidence smoothing, quality diagnostics, snapshots, logs and phone-camera testing.</p>
+          <div class="hero-actions"><a class="btn primary" href="/app.html">Launch live workbench</a><a class="btn" href="/docs/HOW_IT_WORKS.md">Read architecture</a></div>
+          <div class="proof-row">
+            <div class="proof"><strong>189</strong><span class="muted">action labels</span></div>
+            <div class="proof"><strong>336</strong><span class="muted">object/context labels</span></div>
+            <div class="proof"><strong>0</strong><span class="muted">API keys</span></div>
+          </div>
+        </div>
+        <div class="product-shot">
+          <img src="/previews/detection-preview.png" alt="Vision of Vansh detection preview" />
+          <div class="shot-meta"><span>Synced overlay renderer</span><span>Local runtime</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell">
+      <div class="section-head"><h2>Built to look like a product, not a random AI demo.</h2><p>Clean hierarchy, readable telemetry, model health checks, action candidates, object context, and calibration guidance make it demo-ready for GitHub and LinkedIn.</p></div>
+      <div class="feature-grid">
+        <article class="panel feature-card"><img src="/assets/gallery/technical-01.png" alt="technical camera lab" /><h3>Frame-perfect mapping</h3><p>The overlay maps landmarks and object boxes onto the exact visible video rectangle, including mobile portrait cameras and front-camera mirroring.</p></article>
+        <article class="panel feature-card"><img src="/assets/gallery/technical-05.png" alt="technical action model" /><h3>Action + object fusion</h3><p>Pose landmarks, joint angles, motion history and object cues are combined to classify actions and show top candidate predictions.</p></article>
+        <article class="panel feature-card"><img src="/assets/gallery/technical-09.png" alt="quality dashboard" /><h3>Demo diagnostics</h3><p>FPS, resolution, latency, model states, visibility, lighting and stability are visible so you can tune the camera setup quickly.</p></article>
+      </div>
+    </section>
+
+    <section class="section shell">
+      <div class="section-head"><h2>Technical visuals included.</h2><p>Ten custom product-style visuals are bundled in the repo for documentation, GitHub screenshots and project presentation.</p></div>
+      <div class="gallery">
+        <img src="/assets/gallery/technical-01.png" alt="technical visual 1" /><img src="/assets/gallery/technical-02.png" alt="technical visual 2" /><img src="/assets/gallery/technical-03.png" alt="technical visual 3" /><img src="/assets/gallery/technical-04.png" alt="technical visual 4" /><img src="/assets/gallery/technical-05.png" alt="technical visual 5" /><img src="/assets/gallery/technical-06.png" alt="technical visual 6" /><img src="/assets/gallery/technical-07.png" alt="technical visual 7" /><img src="/assets/gallery/technical-08.png" alt="technical visual 8" /><img src="/assets/gallery/technical-09.png" alt="technical visual 9" /><img src="/assets/gallery/technical-10.png" alt="technical visual 10" />
+      </div>
+    </section>
+
+    <section class="section shell">
+      <div class="split">
+        <div class="panel"><p class="section-kicker">Works best for</p><ul class="check-list"><li>Stand, sit, stare/looking, watching, walk, run, jump, dance, bend, squat.</li><li>Punch, kick, boxing guard, push-up, plank, wave, clap, phone call, reading, typing, drink.</li><li>Objects such as person, phone, TV/screen, laptop, keyboard, book/notebook, bottle, chair, cup and more COCO classes.</li></ul></div>
+        <div class="panel"><p class="section-kicker">Engineering honesty</p><p class="lead">It is built to be strong and precise, but no browser-only local model can guarantee perfect recognition for every action/object without custom training data. This project avoids fake certainty by showing confidence, candidates and uncertainty.</p></div>
+      </div>
+    </section>
+
+    <section class="section shell"><div class="cta"><div><h2>Open the workbench and test your camera.</h2><p>Use Chrome, allow camera access, keep your full body visible, and switch on grid mode to verify overlay syncing.</p></div><a class="btn primary" href="/app.html">Launch detector</a></div></section>
+  </main>
+
+  <footer class="footer"><div class="shell">Vision of Vansh • Local action and object recognition • Built for professional demo use.</div></footer>
+</body>
+</html>

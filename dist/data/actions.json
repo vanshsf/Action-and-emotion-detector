@@ -1,0 +1,3371 @@
+[
+  {
+    "id": "stand",
+    "name": "Stand",
+    "category": "Basic posture",
+    "description": "Person is upright, stable, both feet on ground.",
+    "difficulty": "easy",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.62,
+    "example_pose_description": "Head above shoulders, torso vertical, knees extended.",
+    "limitations": "Needs full body visibility."
+  },
+  {
+    "id": "sit",
+    "name": "Sit",
+    "category": "Basic posture",
+    "description": "Person is seated or in a chair-like posture.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.62,
+    "example_pose_description": "Hips low, knees bent, torso upright.",
+    "limitations": "Chair may be outside model context."
+  },
+  {
+    "id": "stare",
+    "name": "Stare / Look Forward",
+    "category": "Emotion/body expression",
+    "description": "Person faces the camera with low movement.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "nose",
+      "shoulders"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Nose centered between shoulders, stable head, almost no body motion.",
+    "limitations": "Camera cannot understand attention perfectly."
+  },
+  {
+    "id": "watching_tv",
+    "name": "Watching / Screen Viewing",
+    "category": "Daily activity",
+    "description": "Person appears to be looking at a screen or object.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.55,
+    "example_pose_description": "Still posture while a TV/laptop/phone object is visible.",
+    "limitations": "Requires object detector context."
+  },
+  {
+    "id": "dance",
+    "name": "Dance",
+    "category": "Dance",
+    "description": "Rhythmic motion with arms/legs changing positions.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "wrists",
+      "elbows",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.6,
+    "example_pose_description": "Repeated arm and hip movement over time.",
+    "limitations": "Depends on motion over several frames."
+  },
+  {
+    "id": "walk",
+    "name": "Walk",
+    "category": "Movement",
+    "description": "Walking movement with alternating legs.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.6,
+    "example_pose_description": "Alternating ankle movement with upright torso.",
+    "limitations": "Hard with stationary webcam if full body not visible."
+  },
+  {
+    "id": "run",
+    "name": "Run",
+    "category": "Movement",
+    "description": "Fast locomotion movement.",
+    "difficulty": "hard",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.62,
+    "example_pose_description": "High leg speed, bouncing hips, upright torso.",
+    "limitations": "Needs visible legs and enough space."
+  },
+  {
+    "id": "jump",
+    "name": "Jump",
+    "category": "Movement",
+    "description": "Jumping or airborne body motion.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "hips",
+      "ankles"
+    ],
+    "confidence_threshold": 0.62,
+    "example_pose_description": "Hip center moves up/down sharply, feet may leave ground.",
+    "limitations": "Floor/feet visibility improves detection."
+  },
+  {
+    "id": "punch",
+    "name": "Punch",
+    "category": "Fighting gestures",
+    "description": "One arm thrusts forward or outward quickly.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulder",
+      "elbow",
+      "wrist"
+    ],
+    "confidence_threshold": 0.64,
+    "example_pose_description": "One wrist extends far from shoulder with velocity.",
+    "limitations": "Side view works best."
+  },
+  {
+    "id": "kick",
+    "name": "Kick",
+    "category": "Fighting gestures",
+    "description": "One leg extends forward/upward like a kick.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "hip",
+      "knee",
+      "ankle"
+    ],
+    "confidence_threshold": 0.62,
+    "example_pose_description": "One ankle high or far forward with extended knee.",
+    "limitations": "Needs full lower body."
+  },
+  {
+    "id": "boxing_guard",
+    "name": "Boxing Guard",
+    "category": "Fighting gestures",
+    "description": "Hands raised near face in protective stance.",
+    "difficulty": "easy",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "wrists",
+      "elbows",
+      "face"
+    ],
+    "confidence_threshold": 0.62,
+    "example_pose_description": "Both wrists near head, elbows bent.",
+    "limitations": "Can be confused with phone/face touch."
+  },
+  {
+    "id": "push_up",
+    "name": "Push-up",
+    "category": "Fitness",
+    "description": "Horizontal body with arms bending/straightening.",
+    "difficulty": "hard",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "hips",
+      "ankles"
+    ],
+    "confidence_threshold": 0.6,
+    "example_pose_description": "Body mostly horizontal, elbows bend over time.",
+    "limitations": "Needs side view and floor visibility."
+  },
+  {
+    "id": "squat",
+    "name": "Squat",
+    "category": "Fitness",
+    "description": "Knees bent, hips lowered, torso upright.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.63,
+    "example_pose_description": "Hip drops toward knees with knees bent.",
+    "limitations": "Camera angle matters."
+  },
+  {
+    "id": "plank",
+    "name": "Plank",
+    "category": "Fitness",
+    "description": "Straight horizontal body supported by arms.",
+    "difficulty": "hard",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "hips",
+      "ankles"
+    ],
+    "confidence_threshold": 0.56,
+    "example_pose_description": "Shoulders, hips and ankles nearly aligned horizontally.",
+    "limitations": "Only works if full body side view visible."
+  },
+  {
+    "id": "bend",
+    "name": "Bend",
+    "category": "Basic posture",
+    "description": "Person bends torso forward or downward.",
+    "difficulty": "easy",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "hips",
+      "head"
+    ],
+    "confidence_threshold": 0.62,
+    "example_pose_description": "Torso leans strongly from hips.",
+    "limitations": "May confuse with picking object."
+  },
+  {
+    "id": "wave",
+    "name": "Wave",
+    "category": "Social gestures",
+    "description": "One or both hands raised and moving side-to-side.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "wrist",
+      "elbow",
+      "shoulder"
+    ],
+    "confidence_threshold": 0.62,
+    "example_pose_description": "Wrist above shoulder with repeated motion.",
+    "limitations": "Needs hand visible."
+  },
+  {
+    "id": "clap",
+    "name": "Clap",
+    "category": "Social gestures",
+    "description": "Hands come together repeatedly.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "left_wrist",
+      "right_wrist"
+    ],
+    "confidence_threshold": 0.62,
+    "example_pose_description": "Both wrists close together with movement.",
+    "limitations": "Hand occlusion reduces confidence."
+  },
+  {
+    "id": "hug",
+    "name": "Hug",
+    "category": "Social gestures",
+    "description": "Arms open/forward around another person or self.",
+    "difficulty": "hard",
+    "detection_type": "pose_context",
+    "key_body_parts": [
+      "wrists",
+      "elbows",
+      "person_context"
+    ],
+    "confidence_threshold": 0.55,
+    "example_pose_description": "Both arms forward or wrapped, elbows bent.",
+    "limitations": "True hug requires two people visible; single-pose is approximate."
+  },
+  {
+    "id": "kiss",
+    "name": "Kiss",
+    "category": "Social gestures",
+    "description": "Kissing gesture or face leaning gesture.",
+    "difficulty": "hard",
+    "detection_type": "pose_context",
+    "key_body_parts": [
+      "head",
+      "hands",
+      "person_context"
+    ],
+    "confidence_threshold": 0.52,
+    "example_pose_description": "Head leans forward with another person/face context.",
+    "limitations": "Needs two people/face context; webcam pose-only cannot confirm."
+  },
+  {
+    "id": "forehead_kiss",
+    "name": "Forehead Kiss",
+    "category": "Social gestures",
+    "description": "A person leans down toward another person\u2019s head.",
+    "difficulty": "hard",
+    "detection_type": "pose_context",
+    "key_body_parts": [
+      "head",
+      "shoulders",
+      "person_context"
+    ],
+    "confidence_threshold": 0.52,
+    "example_pose_description": "Upper body leans toward another person at lower head height.",
+    "limitations": "Requires two people; approximate without face detector."
+  },
+  {
+    "id": "sleep",
+    "name": "Sleep",
+    "category": "Resting",
+    "description": "Person lying down or resting with low motion.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "head",
+      "shoulders",
+      "hips",
+      "ankles"
+    ],
+    "confidence_threshold": 0.6,
+    "example_pose_description": "Body horizontal or head supported with very low movement.",
+    "limitations": "Bed/scene context not always detected."
+  },
+  {
+    "id": "lie_down",
+    "name": "Lie Down",
+    "category": "Resting",
+    "description": "Person is lying horizontally.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "hips",
+      "ankles"
+    ],
+    "confidence_threshold": 0.62,
+    "example_pose_description": "Torso and legs horizontal across camera frame.",
+    "limitations": "Needs full body visible."
+  },
+  {
+    "id": "phone_call",
+    "name": "Phone Call",
+    "category": "Daily activity",
+    "description": "Hand near ear as if using phone.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrist",
+      "ear",
+      "phone"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Wrist near ear; phone object may be detected.",
+    "limitations": "Object may be hidden by hand."
+  },
+  {
+    "id": "selfie_pose",
+    "name": "Selfie Pose",
+    "category": "Daily activity",
+    "description": "Arm extended with phone-like object.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrist",
+      "shoulder",
+      "phone"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "One arm extended outward, possible phone object.",
+    "limitations": "Needs phone visibility."
+  },
+  {
+    "id": "read",
+    "name": "Read",
+    "category": "Daily activity",
+    "description": "Person holds or looks down at book/notebook.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "head",
+      "hands",
+      "book"
+    ],
+    "confidence_threshold": 0.56,
+    "example_pose_description": "Head down, hands near chest, book visible.",
+    "limitations": "Book/notebook class can be confused."
+  },
+  {
+    "id": "write",
+    "name": "Write",
+    "category": "Daily activity",
+    "description": "Hand positioned near table/notebook with still torso.",
+    "difficulty": "hard",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "hand",
+      "notebook",
+      "pen"
+    ],
+    "confidence_threshold": 0.52,
+    "example_pose_description": "Head down, one hand near lower frame/table.",
+    "limitations": "Pen is too small for most object models."
+  },
+  {
+    "id": "type",
+    "name": "Type",
+    "category": "Daily activity",
+    "description": "Hands placed forward/down as if using keyboard/laptop.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "laptop"
+    ],
+    "confidence_threshold": 0.56,
+    "example_pose_description": "Both wrists forward/down, head looking down.",
+    "limitations": "Keyboard may not be detected."
+  },
+  {
+    "id": "drink",
+    "name": "Drink Water",
+    "category": "Daily activity",
+    "description": "Hand moves toward mouth holding cup/bottle.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrist",
+      "mouth",
+      "cup",
+      "bottle"
+    ],
+    "confidence_threshold": 0.57,
+    "example_pose_description": "Wrist near mouth and cup/bottle context.",
+    "limitations": "Object can be hidden."
+  },
+  {
+    "id": "eat",
+    "name": "Eat",
+    "category": "Daily activity",
+    "description": "Hand moves toward mouth repeatedly.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "wrist",
+      "mouth"
+    ],
+    "confidence_threshold": 0.55,
+    "example_pose_description": "Wrist near mouth with repeated motion.",
+    "limitations": "Food object often not visible."
+  },
+  {
+    "id": "point",
+    "name": "Point",
+    "category": "Social gestures",
+    "description": "Arm extended in a direction.",
+    "difficulty": "easy",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulder",
+      "elbow",
+      "wrist"
+    ],
+    "confidence_threshold": 0.6,
+    "example_pose_description": "One arm straight and extended.",
+    "limitations": "Can look like punch without velocity."
+  },
+  {
+    "id": "salute",
+    "name": "Salute",
+    "category": "Social gestures",
+    "description": "Hand raised to forehead.",
+    "difficulty": "easy",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "wrist",
+      "forehead"
+    ],
+    "confidence_threshold": 0.6,
+    "example_pose_description": "Wrist near forehead, elbow out.",
+    "limitations": "Confusable with face touch."
+  },
+  {
+    "id": "pray",
+    "name": "Pray / Namaste",
+    "category": "Social gestures",
+    "description": "Hands together near chest/face.",
+    "difficulty": "easy",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "wrists",
+      "chest"
+    ],
+    "confidence_threshold": 0.61,
+    "example_pose_description": "Wrists close together at chest level.",
+    "limitations": "Can be confused with clap still frame."
+  },
+  {
+    "id": "hands_on_hips",
+    "name": "Hands on Hips",
+    "category": "Emotion/body expression",
+    "description": "Hands placed near hips.",
+    "difficulty": "easy",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "wrists",
+      "hips"
+    ],
+    "confidence_threshold": 0.62,
+    "example_pose_description": "Both wrists close to hip landmarks.",
+    "limitations": "Loose clothing may hide hands."
+  },
+  {
+    "id": "arms_crossed",
+    "name": "Arms Crossed",
+    "category": "Emotion/body expression",
+    "description": "Forearms crossed across torso.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "wrists",
+      "elbows",
+      "torso"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Wrists lie across opposite side of torso.",
+    "limitations": "Occlusion may reduce landmark quality."
+  },
+  {
+    "id": "stretch",
+    "name": "Stretch",
+    "category": "Fitness",
+    "description": "Arms/legs extended in stretching pose.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "wrists",
+      "ankles",
+      "torso"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Extended arms and elongated body.",
+    "limitations": "Many stretch variants exist."
+  },
+  {
+    "id": "yoga_pose",
+    "name": "Yoga Pose",
+    "category": "Fitness",
+    "description": "A yoga-like balanced/static posture.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "wrists",
+      "ankles",
+      "hips"
+    ],
+    "confidence_threshold": 0.56,
+    "example_pose_description": "Stable body, extended limbs, low movement.",
+    "limitations": "Many yoga poses require custom training."
+  },
+  {
+    "id": "meditation",
+    "name": "Meditation",
+    "category": "Resting",
+    "description": "Sitting still with hands low or together.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "hips",
+      "wrists"
+    ],
+    "confidence_threshold": 0.56,
+    "example_pose_description": "Sitting cross-legged/low movement, hands near lap.",
+    "limitations": "Cross-legged may be outside frame."
+  },
+  {
+    "id": "crawl",
+    "name": "Crawl",
+    "category": "Movement",
+    "description": "Hands and knees near floor, body horizontal.",
+    "difficulty": "hard",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "wrists",
+      "knees",
+      "hips"
+    ],
+    "confidence_threshold": 0.56,
+    "example_pose_description": "Wrists and knees low, torso horizontal.",
+    "limitations": "Needs floor-level view."
+  },
+  {
+    "id": "kneel",
+    "name": "Kneel",
+    "category": "Basic posture",
+    "description": "Person kneeling with one/both knees bent low.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Knees close to floor, torso upright.",
+    "limitations": "Lower-body visibility required."
+  },
+  {
+    "id": "crouch",
+    "name": "Crouch",
+    "category": "Basic posture",
+    "description": "Low posture with bent knees.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "hips",
+      "knees"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Hip low, knees bent, torso forward.",
+    "limitations": "Confusable with squat."
+  },
+  {
+    "id": "throw",
+    "name": "Throw",
+    "category": "Sports",
+    "description": "Arm moves backward then forward in throwing motion.",
+    "difficulty": "hard",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulder",
+      "elbow",
+      "wrist"
+    ],
+    "confidence_threshold": 0.56,
+    "example_pose_description": "High wrist velocity and overarm extension.",
+    "limitations": "Needs motion sequence."
+  },
+  {
+    "id": "catch",
+    "name": "Catch",
+    "category": "Sports",
+    "description": "Arms reach forward together.",
+    "difficulty": "hard",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "wrists",
+      "elbows"
+    ],
+    "confidence_threshold": 0.54,
+    "example_pose_description": "Both hands extend forward, then close.",
+    "limitations": "Object may not be tracked."
+  },
+  {
+    "id": "lift",
+    "name": "Lift Object",
+    "category": "Daily activity",
+    "description": "Hands move upward from low to high.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "wrists",
+      "hips",
+      "shoulders"
+    ],
+    "confidence_threshold": 0.56,
+    "example_pose_description": "Hands rise while torso stabilizes.",
+    "limitations": "Object may be invisible."
+  },
+  {
+    "id": "carry",
+    "name": "Carry Object",
+    "category": "Daily activity",
+    "description": "Arms held low/front while body upright.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "object"
+    ],
+    "confidence_threshold": 0.54,
+    "example_pose_description": "Hands hold a detected object near torso.",
+    "limitations": "Requires object visibility."
+  },
+  {
+    "id": "looking_down",
+    "name": "Looking Down",
+    "category": "Emotion/body expression",
+    "description": "Head/nose angle indicates looking downward.",
+    "difficulty": "easy",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "nose",
+      "shoulders"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Nose lower relative to shoulder line.",
+    "limitations": "Pose landmarks do not know eye gaze."
+  },
+  {
+    "id": "looking_up",
+    "name": "Looking Up",
+    "category": "Emotion/body expression",
+    "description": "Head/nose angle indicates looking upward.",
+    "difficulty": "easy",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "nose",
+      "shoulders"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Nose/head elevated with shoulder stability.",
+    "limitations": "Approximate."
+  },
+  {
+    "id": "turn_around",
+    "name": "Turn Around",
+    "category": "Movement",
+    "description": "Body rotates away from camera.",
+    "difficulty": "hard",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "hips"
+    ],
+    "confidence_threshold": 0.52,
+    "example_pose_description": "Shoulder width changes or landmarks become asymmetric.",
+    "limitations": "Needs multi-frame orientation."
+  },
+  {
+    "id": "lean_left",
+    "name": "Lean Left",
+    "category": "Basic posture",
+    "description": "Torso leans left.",
+    "difficulty": "easy",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "hips"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Shoulder center shifted left of hip center.",
+    "limitations": "Mirrored camera can invert left/right."
+  },
+  {
+    "id": "lean_right",
+    "name": "Lean Right",
+    "category": "Basic posture",
+    "description": "Torso leans right.",
+    "difficulty": "easy",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "hips"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Shoulder center shifted right of hip center.",
+    "limitations": "Mirrored camera can invert left/right."
+  },
+  {
+    "id": "victory_sign",
+    "name": "Victory Sign",
+    "category": "Social gestures",
+    "description": "Hand raised with victory sign-like pose.",
+    "difficulty": "hard",
+    "detection_type": "pose_context",
+    "key_body_parts": [
+      "wrist",
+      "hand"
+    ],
+    "confidence_threshold": 0.5,
+    "example_pose_description": "Wrist raised near head.",
+    "limitations": "Pose model does not detect fingers, so this is approximate."
+  },
+  {
+    "id": "thumbs_up",
+    "name": "Thumbs Up",
+    "category": "Social gestures",
+    "description": "Thumbs-up-like gesture.",
+    "difficulty": "hard",
+    "detection_type": "pose_context",
+    "key_body_parts": [
+      "wrist",
+      "hand"
+    ],
+    "confidence_threshold": 0.5,
+    "example_pose_description": "Hand raised forward.",
+    "limitations": "Pose model does not detect fingers."
+  },
+  {
+    "id": "football_kick",
+    "name": "Football Kick",
+    "category": "Sports",
+    "description": "Recognition profile for football kick using pose geometry, temporal motion and context signals.",
+    "difficulty": "hard",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.54,
+    "example_pose_description": "Pose/movement pattern associated with football kick.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "basketball_shot",
+    "name": "Basketball Shot",
+    "category": "Sports",
+    "description": "Recognition profile for basketball shot using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with basketball shot.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "tennis_swing",
+    "name": "Tennis Swing",
+    "category": "Sports",
+    "description": "Recognition profile for tennis swing using pose geometry, temporal motion and context signals.",
+    "difficulty": "hard",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.54,
+    "example_pose_description": "Pose/movement pattern associated with tennis swing.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "cricket_bat_swing",
+    "name": "Cricket Bat Swing",
+    "category": "Sports",
+    "description": "Recognition profile for cricket bat swing using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with cricket bat swing.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "badminton_swing",
+    "name": "Badminton Swing",
+    "category": "Sports",
+    "description": "Recognition profile for badminton swing using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with badminton swing.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "golf_swing",
+    "name": "Golf Swing",
+    "category": "Sports",
+    "description": "Recognition profile for golf swing using pose geometry, temporal motion and context signals.",
+    "difficulty": "hard",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.54,
+    "example_pose_description": "Pose/movement pattern associated with golf swing.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "baseball_swing",
+    "name": "Baseball Swing",
+    "category": "Sports",
+    "description": "Recognition profile for baseball swing using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with baseball swing.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "volleyball_spike",
+    "name": "Volleyball Spike",
+    "category": "Sports",
+    "description": "Recognition profile for volleyball spike using pose geometry, temporal motion and context signals.",
+    "difficulty": "hard",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.54,
+    "example_pose_description": "Pose/movement pattern associated with volleyball spike.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "bowling_throw",
+    "name": "Bowling Throw",
+    "category": "Sports",
+    "description": "Recognition profile for bowling throw using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with bowling throw.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "archery_pose",
+    "name": "Archery Pose",
+    "category": "Sports",
+    "description": "Recognition profile for archery pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "hard",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.54,
+    "example_pose_description": "Pose/movement pattern associated with archery pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "cycling_pose",
+    "name": "Cycling Pose",
+    "category": "Sports",
+    "description": "Recognition profile for cycling pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with cycling pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "swimming_motion",
+    "name": "Swimming Motion",
+    "category": "Sports",
+    "description": "Recognition profile for swimming motion using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with swimming motion.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "skating_pose",
+    "name": "Skating Pose",
+    "category": "Sports",
+    "description": "Recognition profile for skating pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "hard",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.54,
+    "example_pose_description": "Pose/movement pattern associated with skating pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "skiing_pose",
+    "name": "Skiing Pose",
+    "category": "Sports",
+    "description": "Recognition profile for skiing pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with skiing pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "skipping_rope_pose",
+    "name": "Skipping Rope Pose",
+    "category": "Fitness",
+    "description": "Recognition profile for skipping rope pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "hard",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.54,
+    "example_pose_description": "Pose/movement pattern associated with skipping rope pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "jumping_jack",
+    "name": "Jumping Jack",
+    "category": "Fitness",
+    "description": "Recognition profile for jumping jack using pose geometry, temporal motion and context signals.",
+    "difficulty": "hard",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.54,
+    "example_pose_description": "Pose/movement pattern associated with jumping jack.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "lunge",
+    "name": "Lunge",
+    "category": "Fitness",
+    "description": "Recognition profile for lunge using pose geometry, temporal motion and context signals.",
+    "difficulty": "hard",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.54,
+    "example_pose_description": "Pose/movement pattern associated with lunge.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "deadlift_pose",
+    "name": "Deadlift Pose",
+    "category": "Fitness",
+    "description": "Recognition profile for deadlift pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "hard",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.54,
+    "example_pose_description": "Pose/movement pattern associated with deadlift pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "pull_up_pose",
+    "name": "Pull-up Pose",
+    "category": "Fitness",
+    "description": "Recognition profile for pull-up pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "hard",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.54,
+    "example_pose_description": "Pose/movement pattern associated with pull-up pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "bicep_curl",
+    "name": "Bicep Curl",
+    "category": "Fitness",
+    "description": "Recognition profile for bicep curl using pose geometry, temporal motion and context signals.",
+    "difficulty": "hard",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.54,
+    "example_pose_description": "Pose/movement pattern associated with bicep curl.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "shoulder_press",
+    "name": "Shoulder Press",
+    "category": "Fitness",
+    "description": "Recognition profile for shoulder press using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with shoulder press.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "mountain_climber",
+    "name": "Mountain Climber",
+    "category": "Fitness",
+    "description": "Recognition profile for mountain climber using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with mountain climber.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "burpee",
+    "name": "Burpee",
+    "category": "Fitness",
+    "description": "Recognition profile for burpee using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with burpee.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "side_plank",
+    "name": "Side Plank",
+    "category": "Fitness",
+    "description": "Recognition profile for side plank using pose geometry, temporal motion and context signals.",
+    "difficulty": "hard",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.54,
+    "example_pose_description": "Pose/movement pattern associated with side plank.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "sit_up",
+    "name": "Sit-up",
+    "category": "Fitness",
+    "description": "Recognition profile for sit-up using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with sit-up.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "crunch",
+    "name": "Crunch",
+    "category": "Fitness",
+    "description": "Recognition profile for crunch using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with crunch.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "high_knees",
+    "name": "High Knees",
+    "category": "Fitness",
+    "description": "Recognition profile for high knees using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with high knees.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "butt_kicks",
+    "name": "Butt Kicks",
+    "category": "Fitness",
+    "description": "Recognition profile for butt kicks using pose geometry, temporal motion and context signals.",
+    "difficulty": "hard",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.54,
+    "example_pose_description": "Pose/movement pattern associated with butt kicks.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "tai_chi_pose",
+    "name": "Tai Chi Pose",
+    "category": "Fitness",
+    "description": "Recognition profile for tai chi pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with tai chi pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "tree_pose",
+    "name": "Tree Pose",
+    "category": "Fitness",
+    "description": "Recognition profile for tree pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with tree pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "warrior_pose",
+    "name": "Warrior Pose",
+    "category": "Fitness",
+    "description": "Recognition profile for warrior pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with warrior pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "child_pose",
+    "name": "Child Pose",
+    "category": "Fitness",
+    "description": "Recognition profile for child pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "hard",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.54,
+    "example_pose_description": "Pose/movement pattern associated with child pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "downward_dog",
+    "name": "Downward Dog",
+    "category": "Fitness",
+    "description": "Recognition profile for downward dog using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with downward dog.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "cobra_pose",
+    "name": "Cobra Pose",
+    "category": "Fitness",
+    "description": "Recognition profile for cobra pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "hard",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.54,
+    "example_pose_description": "Pose/movement pattern associated with cobra pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "bridge_pose",
+    "name": "Bridge Pose",
+    "category": "Fitness",
+    "description": "Recognition profile for bridge pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with bridge pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "tabletop_pose",
+    "name": "Tabletop Pose",
+    "category": "Fitness",
+    "description": "Recognition profile for tabletop pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with tabletop pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "side_stretch",
+    "name": "Side Stretch",
+    "category": "Fitness",
+    "description": "Recognition profile for side stretch using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with side stretch.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "hamstring_stretch",
+    "name": "Hamstring Stretch",
+    "category": "Fitness",
+    "description": "Recognition profile for hamstring stretch using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with hamstring stretch.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "neck_stretch",
+    "name": "Neck Stretch",
+    "category": "Fitness",
+    "description": "Recognition profile for neck stretch using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with neck stretch.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "arm_circle",
+    "name": "Arm Circle",
+    "category": "Fitness",
+    "description": "Recognition profile for arm circle using pose geometry, temporal motion and context signals.",
+    "difficulty": "hard",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.54,
+    "example_pose_description": "Pose/movement pattern associated with arm circle.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "open_door",
+    "name": "Open Door",
+    "category": "Daily activity",
+    "description": "Recognition profile for open door using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with open door.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "close_door",
+    "name": "Close Door",
+    "category": "Daily activity",
+    "description": "Recognition profile for close door using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with close door.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "pick_up_object",
+    "name": "Pick Up Object",
+    "category": "Daily activity",
+    "description": "Recognition profile for pick up object using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with pick up object.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "put_down_object",
+    "name": "Put Down Object",
+    "category": "Daily activity",
+    "description": "Recognition profile for put down object using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with put down object.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "clean_table",
+    "name": "Clean Table",
+    "category": "Daily activity",
+    "description": "Recognition profile for clean table using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with clean table.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "wash_hands",
+    "name": "Wash Hands",
+    "category": "Daily activity",
+    "description": "Recognition profile for wash hands using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with wash hands.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "brush_teeth",
+    "name": "Brush Teeth",
+    "category": "Daily activity",
+    "description": "Recognition profile for brush teeth using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with brush teeth.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "comb_hair",
+    "name": "Comb Hair",
+    "category": "Daily activity",
+    "description": "Recognition profile for comb hair using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with comb hair.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "wear_glasses",
+    "name": "Wear Glasses",
+    "category": "Daily activity",
+    "description": "Recognition profile for wear glasses using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with wear glasses.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "remove_glasses",
+    "name": "Remove Glasses",
+    "category": "Daily activity",
+    "description": "Recognition profile for remove glasses using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with remove glasses.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "wear_jacket",
+    "name": "Wear Jacket",
+    "category": "Daily activity",
+    "description": "Recognition profile for wear jacket using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with wear jacket.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "remove_jacket",
+    "name": "Remove Jacket",
+    "category": "Daily activity",
+    "description": "Recognition profile for remove jacket using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with remove jacket.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "tie_shoes",
+    "name": "Tie Shoes",
+    "category": "Daily activity",
+    "description": "Recognition profile for tie shoes using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with tie shoes.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "open_laptop",
+    "name": "Open Laptop",
+    "category": "Daily activity",
+    "description": "Recognition profile for open laptop using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with open laptop.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "use_mouse",
+    "name": "Use Mouse",
+    "category": "Daily activity",
+    "description": "Recognition profile for use mouse using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with use mouse.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "use_remote",
+    "name": "Use Remote",
+    "category": "Daily activity",
+    "description": "Recognition profile for use remote using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with use remote.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "take_photo",
+    "name": "Take Photo",
+    "category": "Daily activity",
+    "description": "Recognition profile for take photo using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with take photo.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "record_video",
+    "name": "Record Video",
+    "category": "Daily activity",
+    "description": "Recognition profile for record video using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with record video.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "check_watch",
+    "name": "Check Watch",
+    "category": "Daily activity",
+    "description": "Recognition profile for check watch using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with check watch.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "carry_bag",
+    "name": "Carry Bag",
+    "category": "Daily activity",
+    "description": "Recognition profile for carry bag using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with carry bag.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "hold_notebook",
+    "name": "Hold Notebook",
+    "category": "Daily activity",
+    "description": "Recognition profile for hold notebook using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with hold notebook.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "hold_pen",
+    "name": "Hold Pen",
+    "category": "Daily activity",
+    "description": "Recognition profile for hold pen using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with hold pen.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "draw",
+    "name": "Draw",
+    "category": "Daily activity",
+    "description": "Recognition profile for draw using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with draw.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "cook_stir",
+    "name": "Cooking Stir",
+    "category": "Daily activity",
+    "description": "Recognition profile for cooking stir using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with cooking stir.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "cut_food",
+    "name": "Cut Food",
+    "category": "Daily activity",
+    "description": "Recognition profile for cut food using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with cut food.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "sweep",
+    "name": "Sweep",
+    "category": "Daily activity",
+    "description": "Recognition profile for sweep using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with sweep.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "mop",
+    "name": "Mop",
+    "category": "Daily activity",
+    "description": "Recognition profile for mop using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with mop.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "vacuum",
+    "name": "Vacuum",
+    "category": "Daily activity",
+    "description": "Recognition profile for vacuum using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_plus_object",
+    "key_body_parts": [
+      "wrists",
+      "hands",
+      "head",
+      "object_context"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with vacuum.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "sleeping_side_pose",
+    "name": "Sleeping Side Pose",
+    "category": "Resting",
+    "description": "Recognition profile for sleeping side pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with sleeping side pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "sitting_cross_legged",
+    "name": "Sitting Cross-legged",
+    "category": "Resting",
+    "description": "Recognition profile for sitting cross-legged using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with sitting cross-legged.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "rest_head_on_hand",
+    "name": "Rest Head on Hand",
+    "category": "Resting",
+    "description": "Recognition profile for rest head on hand using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with rest head on hand.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "lying_on_back",
+    "name": "Lying on Back",
+    "category": "Resting",
+    "description": "Recognition profile for lying on back using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with lying on back.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "lying_on_side",
+    "name": "Lying on Side",
+    "category": "Resting",
+    "description": "Recognition profile for lying on side using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with lying on side.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "relax_on_sofa",
+    "name": "Relax on Sofa",
+    "category": "Resting",
+    "description": "Recognition profile for relax on sofa using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with relax on sofa.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "nap_at_desk",
+    "name": "Nap at Desk",
+    "category": "Resting",
+    "description": "Recognition profile for nap at desk using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with nap at desk.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "handshake",
+    "name": "Handshake",
+    "category": "Social gestures",
+    "description": "Recognition profile for handshake using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with handshake.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "high_five",
+    "name": "High Five",
+    "category": "Social gestures",
+    "description": "Recognition profile for high five using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with high five.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "fist_bump",
+    "name": "Fist Bump",
+    "category": "Social gestures",
+    "description": "Recognition profile for fist bump using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with fist bump.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "bow",
+    "name": "Bow",
+    "category": "Social gestures",
+    "description": "Recognition profile for bow using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with bow.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "namaste",
+    "name": "Namaste",
+    "category": "Social gestures",
+    "description": "Recognition profile for namaste using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with namaste.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "applause",
+    "name": "Applause",
+    "category": "Social gestures",
+    "description": "Recognition profile for applause using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with applause.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "cheer",
+    "name": "Cheer",
+    "category": "Social gestures",
+    "description": "Recognition profile for cheer using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with cheer.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "raise_hand",
+    "name": "Raise Hand",
+    "category": "Social gestures",
+    "description": "Recognition profile for raise hand using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with raise hand.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "call_me_gesture",
+    "name": "Call Me Gesture",
+    "category": "Social gestures",
+    "description": "Recognition profile for call me gesture using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with call me gesture.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "face_touch",
+    "name": "Face Touch",
+    "category": "Social gestures",
+    "description": "Recognition profile for face touch using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with face touch.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "hair_adjust",
+    "name": "Hair Adjust",
+    "category": "Social gestures",
+    "description": "Recognition profile for hair adjust using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with hair adjust.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "cover_mouth",
+    "name": "Cover Mouth",
+    "category": "Social gestures",
+    "description": "Recognition profile for cover mouth using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with cover mouth.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "cover_face",
+    "name": "Cover Face",
+    "category": "Social gestures",
+    "description": "Recognition profile for cover face using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with cover face.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "shrug",
+    "name": "Shrug",
+    "category": "Social gestures",
+    "description": "Recognition profile for shrug using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with shrug.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "air_quotes",
+    "name": "Air Quotes",
+    "category": "Social gestures",
+    "description": "Recognition profile for air quotes using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with air quotes.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "finger_gun",
+    "name": "Finger Gun",
+    "category": "Social gestures",
+    "description": "Recognition profile for finger gun using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with finger gun.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "peace_pose",
+    "name": "Peace Pose",
+    "category": "Social gestures",
+    "description": "Recognition profile for peace pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with peace pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "heart_hands",
+    "name": "Heart Hands",
+    "category": "Social gestures",
+    "description": "Recognition profile for heart hands using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with heart hands.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "blow_kiss",
+    "name": "Blow Kiss",
+    "category": "Social gestures",
+    "description": "Recognition profile for blow kiss using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with blow kiss.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "forehead_touch",
+    "name": "Forehead Touch",
+    "category": "Social gestures",
+    "description": "Recognition profile for forehead touch using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with forehead touch.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "shoulder_tap",
+    "name": "Shoulder Tap",
+    "category": "Social gestures",
+    "description": "Recognition profile for shoulder tap using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with shoulder tap.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "side_hug",
+    "name": "Side Hug",
+    "category": "Social gestures",
+    "description": "Recognition profile for side hug using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with side hug.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "group_hug",
+    "name": "Group Hug",
+    "category": "Social gestures",
+    "description": "Recognition profile for group hug using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with group hug.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "comfort_hug",
+    "name": "Comfort Hug",
+    "category": "Social gestures",
+    "description": "Recognition profile for comfort hug using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with comfort hug.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "hand_on_shoulder",
+    "name": "Hand on Shoulder",
+    "category": "Social gestures",
+    "description": "Recognition profile for hand on shoulder using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with hand on shoulder.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "congratulate",
+    "name": "Congratulate",
+    "category": "Social gestures",
+    "description": "Recognition profile for congratulate using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with congratulate.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "argue_pose",
+    "name": "Argue Pose",
+    "category": "Social gestures",
+    "description": "Recognition profile for argue pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with argue pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "explain_with_hands",
+    "name": "Explain with Hands",
+    "category": "Social gestures",
+    "description": "Recognition profile for explain with hands using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with explain with hands.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "robot_dance",
+    "name": "Robot Dance",
+    "category": "Dance",
+    "description": "Recognition profile for robot dance using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with robot dance.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "bhangra_step",
+    "name": "Bhangra Step",
+    "category": "Dance",
+    "description": "Recognition profile for bhangra step using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with bhangra step.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "hip_hop_step",
+    "name": "Hip-hop Step",
+    "category": "Dance",
+    "description": "Recognition profile for hip-hop step using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with hip-hop step.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "freestyle_dance",
+    "name": "Freestyle Dance",
+    "category": "Dance",
+    "description": "Recognition profile for freestyle dance using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with freestyle dance.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "spin_dance",
+    "name": "Spin Dance",
+    "category": "Dance",
+    "description": "Recognition profile for spin dance using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with spin dance.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "side_step",
+    "name": "Side Step",
+    "category": "Dance",
+    "description": "Recognition profile for side step using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with side step.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "moonwalk_pose",
+    "name": "Moonwalk Pose",
+    "category": "Dance",
+    "description": "Recognition profile for moonwalk pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with moonwalk pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "garba_step",
+    "name": "Garba Step",
+    "category": "Dance",
+    "description": "Recognition profile for garba step using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with garba step.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "salsa_step",
+    "name": "Salsa Step",
+    "category": "Dance",
+    "description": "Recognition profile for salsa step using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with salsa step.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "hand_wave_dance",
+    "name": "Hand Wave Dance",
+    "category": "Dance",
+    "description": "Recognition profile for hand wave dance using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with hand wave dance.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "shoulder_roll",
+    "name": "Shoulder Roll",
+    "category": "Dance",
+    "description": "Recognition profile for shoulder roll using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with shoulder roll.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "head_bob",
+    "name": "Head Bob",
+    "category": "Dance",
+    "description": "Recognition profile for head bob using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "temporal_pose",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with head bob.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "angry_stance",
+    "name": "Angry Stance",
+    "category": "Emotion/body expression",
+    "description": "Recognition profile for angry stance using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with angry stance.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "confident_stance",
+    "name": "Confident Stance",
+    "category": "Emotion/body expression",
+    "description": "Recognition profile for confident stance using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with confident stance.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "tired_pose",
+    "name": "Tired Pose",
+    "category": "Emotion/body expression",
+    "description": "Recognition profile for tired pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with tired pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "surprised_pose",
+    "name": "Surprised Pose",
+    "category": "Emotion/body expression",
+    "description": "Recognition profile for surprised pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with surprised pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "sad_pose",
+    "name": "Sad Pose",
+    "category": "Emotion/body expression",
+    "description": "Recognition profile for sad pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with sad pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "happy_pose",
+    "name": "Happy Pose",
+    "category": "Emotion/body expression",
+    "description": "Recognition profile for happy pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with happy pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "nervous_pose",
+    "name": "Nervous Pose",
+    "category": "Emotion/body expression",
+    "description": "Recognition profile for nervous pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with nervous pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "thinking_pose",
+    "name": "Thinking Pose",
+    "category": "Emotion/body expression",
+    "description": "Recognition profile for thinking pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with thinking pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "celebration_pose",
+    "name": "Celebration Pose",
+    "category": "Emotion/body expression",
+    "description": "Recognition profile for celebration pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with celebration pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "presentation_pose",
+    "name": "Presentation Pose",
+    "category": "Emotion/body expression",
+    "description": "Recognition profile for presentation pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with presentation pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "model_pose",
+    "name": "Model Pose",
+    "category": "Emotion/body expression",
+    "description": "Recognition profile for model pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with model pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "photo_pose",
+    "name": "Photo Pose",
+    "category": "Emotion/body expression",
+    "description": "Recognition profile for photo pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with photo pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "lean_on_wall",
+    "name": "Lean on Wall",
+    "category": "Basic posture",
+    "description": "Recognition profile for lean on wall using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with lean on wall.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "one_leg_stand",
+    "name": "One-leg Stand",
+    "category": "Basic posture",
+    "description": "Recognition profile for one-leg stand using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with one-leg stand.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "half_turn_pose",
+    "name": "Half Turn Pose",
+    "category": "Basic posture",
+    "description": "Recognition profile for half turn pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with half turn pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "back_facing",
+    "name": "Back Facing",
+    "category": "Basic posture",
+    "description": "Recognition profile for back facing using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with back facing.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "side_facing",
+    "name": "Side Facing",
+    "category": "Basic posture",
+    "description": "Recognition profile for side facing using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with side facing.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "hands_behind_back",
+    "name": "Hands Behind Back",
+    "category": "Basic posture",
+    "description": "Recognition profile for hands behind back using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with hands behind back.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "hands_in_pockets",
+    "name": "Hands in Pockets",
+    "category": "Basic posture",
+    "description": "Recognition profile for hands in pockets using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with hands in pockets.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "arms_overhead",
+    "name": "Arms Overhead",
+    "category": "Basic posture",
+    "description": "Recognition profile for arms overhead using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with arms overhead.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "arms_out_wide",
+    "name": "Arms Out Wide",
+    "category": "Basic posture",
+    "description": "Recognition profile for arms out wide using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with arms out wide.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "t_pose",
+    "name": "T-Pose",
+    "category": "Basic posture",
+    "description": "Recognition profile for t-pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with t-pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  },
+  {
+    "id": "a_pose",
+    "name": "A-Pose",
+    "category": "Basic posture",
+    "description": "Recognition profile for a-pose using pose geometry, temporal motion and context signals.",
+    "difficulty": "medium",
+    "detection_type": "pose_rule",
+    "key_body_parts": [
+      "shoulders",
+      "elbows",
+      "wrists",
+      "hips",
+      "knees",
+      "ankles"
+    ],
+    "confidence_threshold": 0.58,
+    "example_pose_description": "Pose/movement pattern associated with a-pose.",
+    "limitations": "This label is part of the large action database; reliable detection improves with clear full-body visibility and custom training samples."
+  }
+]

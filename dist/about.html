@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Engineering | Vision of Vansh</title>
+  <link rel="icon" href="/assets/brand/favicon.svg" />
+  <link rel="stylesheet" crossorigin href="/assets/global-CIplNkSn.css">
+  <link rel="stylesheet" crossorigin href="/assets/landing-Dg-J3ear.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand-lockup" href="/index.html"><img src="/assets/brand/logo.svg" alt="Vision of Vansh logo" /><span>Vision of Vansh<small>Engineering Notes</small></span></a>
+    <nav class="topnav"><a href="/app.html">Open detector</a><a href="/docs/SETUP.md">Setup</a><a href="/docs/MOBILE_TESTING.md">Mobile</a></nav>
+    <a class="btn primary small" href="/app.html">Test camera</a>
+  </header>
+
+  <main>
+    <section class="hero shell">
+      <p class="section-kicker">Engineering overview</p>
+      <h1>How the recognition pipeline works.</h1>
+      <p class="lead">The app combines a real camera stream, pose landmarks, object detections, coordinate mapping, temporal smoothing and camera-quality diagnostics. It prioritizes believable engineering over fake accuracy claims.</p>
+    </section>
+    <section class="section shell">
+      <div class="feature-grid">
+        <article class="panel feature-card"><img src="/assets/gallery/technical-02.png" alt="pose tracking visual" /><h3>Pose tracking</h3><p>MediaPipe Pose extracts 33 body landmarks. The classifier uses angles, body orientation, limb positions and motion history.</p></article>
+        <article class="panel feature-card"><img src="/assets/gallery/technical-03.png" alt="object detection visual" /><h3>Object context</h3><p>COCO-SSD detects common objects. The app adds aliases such as cell phone → phone and book → book/notebook.</p></article>
+        <article class="panel feature-card"><img src="/assets/gallery/technical-01.png" alt="sync visual" /><h3>Overlay sync</h3><p>Landmarks and boxes are mapped to the visible video rectangle using contain-fit math, so portrait, landscape and mirrored cameras align correctly.</p></article>
+      </div>
+    </section>
+    <section class="section shell"><div class="cta"><div><h2>Run the actual camera test.</h2><p>Start the camera, enable Grid mode, and verify that the skeleton and boxes stay locked to your body and objects.</p></div><a class="btn primary" href="/app.html">Open workbench</a></div></section>
+  </main>
+</body>
+</html>

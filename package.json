@@ -1,0 +1,29 @@
+{
+  "name": "vision-of-vansh-calibrated",
+  "version": "6.0.0",
+  "description": "Professional local action, object and expression recognition workbench with calibrated decision gates, synced overlays, framing guidance and mobile camera support.",
+  "type": "module",
+  "private": false,
+  "scripts": {
+    "postinstall": "node scripts/postinstall-vendor.js",
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "validate": "node scripts/validate-databases.js",
+    "health": "node scripts/health-check.js",
+    "check": "npm run validate && npm run health && npm run sync:test && npm run trial:test && node --check src/app-main.js && node --check src/core/overlay-renderer.js && node --check src/core/camera-manager.js && node --check src/core/quality-analyzer.js && node --check src/core/coordinate-mapper.js && node --check src/ml/face-engine.js && node --check src/recognition/expression-classifier.js && node --check src/recognition/action-classifier.js && node --check src/recognition/pose-features.js && node --check src/recognition/temporal-smoother.js && node --check src/ui/dashboard.js",
+    "cache:coco": "node scripts/cache-coco-model.js",
+    "sync:test": "node scripts/overlay-sync-test.js",
+    "trial:test": "node scripts/synthetic-recognition-test.js"
+  },
+  "dependencies": {
+    "@mediapipe/camera_utils": "^0.3.1675466862",
+    "@mediapipe/drawing_utils": "^0.3.1675466124",
+    "@mediapipe/face_mesh": "^0.4.1633559619",
+    "@mediapipe/pose": "^0.5.1675469404",
+    "@tensorflow-models/coco-ssd": "^2.2.3",
+    "@tensorflow/tfjs": "^4.22.0",
+    "vite": "^5.4.11"
+  },
+  "devDependencies": {}
+}

@@ -1,0 +1,27 @@
+{
+  "stand": [
+    "upright torso",
+    "low motion",
+    "knees mostly extended"
+  ],
+  "sit": [
+    "hips low",
+    "knees bent",
+    "torso stable"
+  ],
+  "dance": [
+    "high wrist speed",
+    "hip sway",
+    "alternating limbs"
+  ],
+  "punch": [
+    "one wrist extends fast",
+    "elbow opens",
+    "torso stable"
+  ],
+  "kick": [
+    "one ankle rises",
+    "knee opens",
+    "standing leg stable"
+  ]
+}

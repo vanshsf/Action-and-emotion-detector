@@ -1,0 +1,2690 @@
+[
+  {
+    "id": "person",
+    "name": "Person",
+    "category": "COCO-supported",
+    "detector_mapping": "person",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "bicycle",
+    "name": "Bicycle",
+    "category": "COCO-supported",
+    "detector_mapping": "bicycle",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "car",
+    "name": "Car",
+    "category": "COCO-supported",
+    "detector_mapping": "car",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "motorcycle",
+    "name": "Motorcycle",
+    "category": "COCO-supported",
+    "detector_mapping": "motorcycle",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "airplane",
+    "name": "Airplane",
+    "category": "COCO-supported",
+    "detector_mapping": "airplane",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "bus",
+    "name": "Bus",
+    "category": "COCO-supported",
+    "detector_mapping": "bus",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "train",
+    "name": "Train",
+    "category": "COCO-supported",
+    "detector_mapping": "train",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "truck",
+    "name": "Truck",
+    "category": "COCO-supported",
+    "detector_mapping": "truck",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "boat",
+    "name": "Boat",
+    "category": "COCO-supported",
+    "detector_mapping": "boat",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "traffic_light",
+    "name": "Traffic Light",
+    "category": "COCO-supported",
+    "detector_mapping": "traffic light",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "fire_hydrant",
+    "name": "Fire Hydrant",
+    "category": "COCO-supported",
+    "detector_mapping": "fire hydrant",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "stop_sign",
+    "name": "Stop Sign",
+    "category": "COCO-supported",
+    "detector_mapping": "stop sign",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "parking_meter",
+    "name": "Parking Meter",
+    "category": "COCO-supported",
+    "detector_mapping": "parking meter",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "bench",
+    "name": "Bench",
+    "category": "COCO-supported",
+    "detector_mapping": "bench",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "bird",
+    "name": "Bird",
+    "category": "COCO-supported",
+    "detector_mapping": "bird",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "cat",
+    "name": "Cat",
+    "category": "COCO-supported",
+    "detector_mapping": "cat",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "dog",
+    "name": "Dog",
+    "category": "COCO-supported",
+    "detector_mapping": "dog",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "horse",
+    "name": "Horse",
+    "category": "COCO-supported",
+    "detector_mapping": "horse",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "sheep",
+    "name": "Sheep",
+    "category": "COCO-supported",
+    "detector_mapping": "sheep",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "cow",
+    "name": "Cow",
+    "category": "COCO-supported",
+    "detector_mapping": "cow",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "elephant",
+    "name": "Elephant",
+    "category": "COCO-supported",
+    "detector_mapping": "elephant",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "bear",
+    "name": "Bear",
+    "category": "COCO-supported",
+    "detector_mapping": "bear",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "zebra",
+    "name": "Zebra",
+    "category": "COCO-supported",
+    "detector_mapping": "zebra",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "giraffe",
+    "name": "Giraffe",
+    "category": "COCO-supported",
+    "detector_mapping": "giraffe",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "backpack",
+    "name": "Backpack",
+    "category": "COCO-supported",
+    "detector_mapping": "backpack",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "umbrella",
+    "name": "Umbrella",
+    "category": "COCO-supported",
+    "detector_mapping": "umbrella",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "handbag",
+    "name": "Handbag",
+    "category": "COCO-supported",
+    "detector_mapping": "handbag",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "tie",
+    "name": "Tie",
+    "category": "COCO-supported",
+    "detector_mapping": "tie",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "suitcase",
+    "name": "Suitcase",
+    "category": "COCO-supported",
+    "detector_mapping": "suitcase",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "frisbee",
+    "name": "Frisbee",
+    "category": "COCO-supported",
+    "detector_mapping": "frisbee",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "skis",
+    "name": "Skis",
+    "category": "COCO-supported",
+    "detector_mapping": "skis",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "snowboard",
+    "name": "Snowboard",
+    "category": "COCO-supported",
+    "detector_mapping": "snowboard",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "sports_ball",
+    "name": "Sports Ball",
+    "category": "COCO-supported",
+    "detector_mapping": "sports ball",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "kite",
+    "name": "Kite",
+    "category": "COCO-supported",
+    "detector_mapping": "kite",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "baseball_bat",
+    "name": "Baseball Bat",
+    "category": "COCO-supported",
+    "detector_mapping": "baseball bat",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "baseball_glove",
+    "name": "Baseball Glove",
+    "category": "COCO-supported",
+    "detector_mapping": "baseball glove",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "skateboard",
+    "name": "Skateboard",
+    "category": "COCO-supported",
+    "detector_mapping": "skateboard",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "surfboard",
+    "name": "Surfboard",
+    "category": "COCO-supported",
+    "detector_mapping": "surfboard",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "tennis_racket",
+    "name": "Tennis Racket",
+    "category": "COCO-supported",
+    "detector_mapping": "tennis racket",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "bottle",
+    "name": "Bottle",
+    "category": "COCO-supported",
+    "detector_mapping": "bottle",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "wine_glass",
+    "name": "Wine Glass",
+    "category": "COCO-supported",
+    "detector_mapping": "wine glass",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "cup",
+    "name": "Cup",
+    "category": "COCO-supported",
+    "detector_mapping": "cup",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "fork",
+    "name": "Fork",
+    "category": "COCO-supported",
+    "detector_mapping": "fork",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "knife",
+    "name": "Knife",
+    "category": "COCO-supported",
+    "detector_mapping": "knife",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "spoon",
+    "name": "Spoon",
+    "category": "COCO-supported",
+    "detector_mapping": "spoon",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "bowl",
+    "name": "Bowl",
+    "category": "COCO-supported",
+    "detector_mapping": "bowl",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "banana",
+    "name": "Banana",
+    "category": "COCO-supported",
+    "detector_mapping": "banana",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "apple",
+    "name": "Apple",
+    "category": "COCO-supported",
+    "detector_mapping": "apple",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "sandwich",
+    "name": "Sandwich",
+    "category": "COCO-supported",
+    "detector_mapping": "sandwich",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "orange",
+    "name": "Orange",
+    "category": "COCO-supported",
+    "detector_mapping": "orange",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "broccoli",
+    "name": "Broccoli",
+    "category": "COCO-supported",
+    "detector_mapping": "broccoli",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "carrot",
+    "name": "Carrot",
+    "category": "COCO-supported",
+    "detector_mapping": "carrot",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "hot_dog",
+    "name": "Hot Dog",
+    "category": "COCO-supported",
+    "detector_mapping": "hot dog",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "pizza",
+    "name": "Pizza",
+    "category": "COCO-supported",
+    "detector_mapping": "pizza",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "donut",
+    "name": "Donut",
+    "category": "COCO-supported",
+    "detector_mapping": "donut",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "cake",
+    "name": "Cake",
+    "category": "COCO-supported",
+    "detector_mapping": "cake",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "chair",
+    "name": "Chair",
+    "category": "COCO-supported",
+    "detector_mapping": "chair",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "couch",
+    "name": "Couch",
+    "category": "COCO-supported",
+    "detector_mapping": "couch",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "potted_plant",
+    "name": "Potted Plant",
+    "category": "COCO-supported",
+    "detector_mapping": "potted plant",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "bed",
+    "name": "Bed",
+    "category": "COCO-supported",
+    "detector_mapping": "bed",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "dining_table",
+    "name": "Dining Table",
+    "category": "COCO-supported",
+    "detector_mapping": "dining table",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "toilet",
+    "name": "Toilet",
+    "category": "COCO-supported",
+    "detector_mapping": "toilet",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "tv",
+    "name": "Tv",
+    "category": "COCO-supported",
+    "detector_mapping": "tv",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "laptop",
+    "name": "Laptop",
+    "category": "COCO-supported",
+    "detector_mapping": "laptop",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "mouse",
+    "name": "Mouse",
+    "category": "COCO-supported",
+    "detector_mapping": "mouse",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "remote",
+    "name": "Remote",
+    "category": "COCO-supported",
+    "detector_mapping": "remote",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "keyboard",
+    "name": "Keyboard",
+    "category": "COCO-supported",
+    "detector_mapping": "keyboard",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "cell_phone",
+    "name": "Cell Phone",
+    "category": "COCO-supported",
+    "detector_mapping": "cell phone",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "microwave",
+    "name": "Microwave",
+    "category": "COCO-supported",
+    "detector_mapping": "microwave",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "oven",
+    "name": "Oven",
+    "category": "COCO-supported",
+    "detector_mapping": "oven",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "toaster",
+    "name": "Toaster",
+    "category": "COCO-supported",
+    "detector_mapping": "toaster",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "sink",
+    "name": "Sink",
+    "category": "COCO-supported",
+    "detector_mapping": "sink",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "refrigerator",
+    "name": "Refrigerator",
+    "category": "COCO-supported",
+    "detector_mapping": "refrigerator",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "book",
+    "name": "Book",
+    "category": "COCO-supported",
+    "detector_mapping": "book",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "clock",
+    "name": "Clock",
+    "category": "COCO-supported",
+    "detector_mapping": "clock",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "vase",
+    "name": "Vase",
+    "category": "COCO-supported",
+    "detector_mapping": "vase",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "scissors",
+    "name": "Scissors",
+    "category": "COCO-supported",
+    "detector_mapping": "scissors",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "teddy_bear",
+    "name": "Teddy Bear",
+    "category": "COCO-supported",
+    "detector_mapping": "teddy bear",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "hair_drier",
+    "name": "Hair Drier",
+    "category": "COCO-supported",
+    "detector_mapping": "hair drier",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "toothbrush",
+    "name": "Toothbrush",
+    "category": "COCO-supported",
+    "detector_mapping": "toothbrush",
+    "realtime_model_supported": true,
+    "notes": "Direct model class."
+  },
+  {
+    "id": "phone",
+    "name": "Phone",
+    "category": "Extended object lexicon",
+    "detector_mapping": "cell phone",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "smartphone",
+    "name": "Smartphone",
+    "category": "Extended object lexicon",
+    "detector_mapping": "cell phone",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "mobile_phone",
+    "name": "Mobile Phone",
+    "category": "Extended object lexicon",
+    "detector_mapping": "cell phone",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "tablet",
+    "name": "Tablet",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "camera",
+    "name": "Camera",
+    "category": "Extended object lexicon",
+    "detector_mapping": "camera_like_object",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "webcam",
+    "name": "Webcam",
+    "category": "Extended object lexicon",
+    "detector_mapping": "camera_like_object",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "dslr_camera",
+    "name": "Dslr Camera",
+    "category": "Extended object lexicon",
+    "detector_mapping": "camera_like_object",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "pen",
+    "name": "Pen",
+    "category": "Extended object lexicon",
+    "detector_mapping": "small_stationery_context",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "pencil",
+    "name": "Pencil",
+    "category": "Extended object lexicon",
+    "detector_mapping": "small_stationery_context",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "notebook",
+    "name": "Notebook",
+    "category": "Extended object lexicon",
+    "detector_mapping": "book",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "diary",
+    "name": "Diary",
+    "category": "Extended object lexicon",
+    "detector_mapping": "book",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "journal",
+    "name": "Journal",
+    "category": "Extended object lexicon",
+    "detector_mapping": "book",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "marker",
+    "name": "Marker",
+    "category": "Extended object lexicon",
+    "detector_mapping": "small_stationery_context",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "eraser",
+    "name": "Eraser",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "ruler",
+    "name": "Ruler",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "charger",
+    "name": "Charger",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "earphones",
+    "name": "Earphones",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "headphones",
+    "name": "Headphones",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "speaker",
+    "name": "Speaker",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "monitor",
+    "name": "Monitor",
+    "category": "Extended object lexicon",
+    "detector_mapping": "tv",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "television",
+    "name": "Television",
+    "category": "Extended object lexicon",
+    "detector_mapping": "tv",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "remote_control",
+    "name": "Remote Control",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "router",
+    "name": "Router",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "tripod",
+    "name": "Tripod",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "keyboard_case",
+    "name": "Keyboard Case",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "mouse_pad",
+    "name": "Mouse Pad",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "wallet",
+    "name": "Wallet",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "keys",
+    "name": "Keys",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "id_card",
+    "name": "Id Card",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "credit_card",
+    "name": "Credit Card",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "watch",
+    "name": "Watch",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "smartwatch",
+    "name": "Smartwatch",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "ring",
+    "name": "Ring",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "bracelet",
+    "name": "Bracelet",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "glasses",
+    "name": "Glasses",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "sunglasses",
+    "name": "Sunglasses",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "mask",
+    "name": "Mask",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "cap",
+    "name": "Cap",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "hat",
+    "name": "Hat",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "helmet",
+    "name": "Helmet",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "shoes",
+    "name": "Shoes",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "sneakers",
+    "name": "Sneakers",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "slippers",
+    "name": "Slippers",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "socks",
+    "name": "Socks",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "shirt",
+    "name": "Shirt",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "jacket",
+    "name": "Jacket",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "hoodie",
+    "name": "Hoodie",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "kurta",
+    "name": "Kurta",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "saree",
+    "name": "Saree",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "bag",
+    "name": "Bag",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "school_bag",
+    "name": "School Bag",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "laptop_bag",
+    "name": "Laptop Bag",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "water_bottle",
+    "name": "Water Bottle",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "thermos",
+    "name": "Thermos",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "plate",
+    "name": "Plate",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "glass",
+    "name": "Glass",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "mug",
+    "name": "Mug",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "lunch_box",
+    "name": "Lunch Box",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "spice_jar",
+    "name": "Spice Jar",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "pan",
+    "name": "Pan",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "pot",
+    "name": "Pot",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "stove",
+    "name": "Stove",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "gas_cylinder",
+    "name": "Gas Cylinder",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "fan",
+    "name": "Fan",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "ceiling_fan",
+    "name": "Ceiling Fan",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "air_conditioner",
+    "name": "Air Conditioner",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "switch_board",
+    "name": "Switch Board",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "socket",
+    "name": "Socket",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "light_bulb",
+    "name": "Light Bulb",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "tube_light",
+    "name": "Tube Light",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "curtain",
+    "name": "Curtain",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "pillow",
+    "name": "Pillow",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "blanket",
+    "name": "Blanket",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "mattress",
+    "name": "Mattress",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "bedsheet",
+    "name": "Bedsheet",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "sofa",
+    "name": "Sofa",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "door",
+    "name": "Door",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "window",
+    "name": "Window",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "mirror",
+    "name": "Mirror",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "plant_pot",
+    "name": "Plant Pot",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "flower",
+    "name": "Flower",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "newspaper",
+    "name": "Newspaper",
+    "category": "Extended object lexicon",
+    "detector_mapping": "book",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "magazine",
+    "name": "Magazine",
+    "category": "Extended object lexicon",
+    "detector_mapping": "book",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "document",
+    "name": "Document",
+    "category": "Extended object lexicon",
+    "detector_mapping": "book",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "passport",
+    "name": "Passport",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "aadhar_card",
+    "name": "Aadhar Card",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "whiteboard",
+    "name": "Whiteboard",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "blackboard",
+    "name": "Blackboard",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "projector",
+    "name": "Projector",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "microphone",
+    "name": "Microphone",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "guitar",
+    "name": "Guitar",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "piano",
+    "name": "Piano",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "drum",
+    "name": "Drum",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "violin",
+    "name": "Violin",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "football",
+    "name": "Football",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "cricket_bat",
+    "name": "Cricket Bat",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "cricket_ball",
+    "name": "Cricket Ball",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "basketball",
+    "name": "Basketball",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "volleyball",
+    "name": "Volleyball",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "badminton_racket",
+    "name": "Badminton Racket",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "shuttlecock",
+    "name": "Shuttlecock",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "golf_club",
+    "name": "Golf Club",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "dumbbell",
+    "name": "Dumbbell",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "barbell",
+    "name": "Barbell",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "yoga_mat",
+    "name": "Yoga Mat",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "skipping_rope",
+    "name": "Skipping Rope",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "treadmill",
+    "name": "Treadmill",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "cycle",
+    "name": "Cycle",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "scooter",
+    "name": "Scooter",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "rickshaw",
+    "name": "Rickshaw",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "auto_rickshaw",
+    "name": "Auto Rickshaw",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "metro_train",
+    "name": "Metro Train",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "traffic_cone",
+    "name": "Traffic Cone",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "street_sign",
+    "name": "Street Sign",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "trash_bin",
+    "name": "Trash Bin",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "dustbin",
+    "name": "Dustbin",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "broom",
+    "name": "Broom",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "mop",
+    "name": "Mop",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "bucket",
+    "name": "Bucket",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "soap",
+    "name": "Soap",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "toothpaste",
+    "name": "Toothpaste",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "comb",
+    "name": "Comb",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "hair_brush",
+    "name": "Hair Brush",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "perfume",
+    "name": "Perfume",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "makeup_brush",
+    "name": "Makeup Brush",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "lipstick",
+    "name": "Lipstick",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "cream_tube",
+    "name": "Cream Tube",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "medicine_strip",
+    "name": "Medicine Strip",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "first_aid_box",
+    "name": "First Aid Box",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "umbrella_stand",
+    "name": "Umbrella Stand",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "printer",
+    "name": "Printer",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "scanner",
+    "name": "Scanner",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "hard_drive",
+    "name": "Hard Drive",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "ssd",
+    "name": "Ssd",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "usb_drive",
+    "name": "Usb Drive",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "memory_card",
+    "name": "Memory Card",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "game_controller",
+    "name": "Game Controller",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "console",
+    "name": "Console",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "vr_headset",
+    "name": "Vr Headset",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "drone",
+    "name": "Drone",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "toy_car",
+    "name": "Toy Car",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "doll",
+    "name": "Doll",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "poster",
+    "name": "Poster",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "frame",
+    "name": "Frame",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "painting",
+    "name": "Painting",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "statue",
+    "name": "Statue",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "wallet_chain",
+    "name": "Wallet Chain",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "shopping_bag",
+    "name": "Shopping Bag",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "grocery_bag",
+    "name": "Grocery Bag",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "parcel",
+    "name": "Parcel",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "cardboard_box",
+    "name": "Cardboard Box",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "tape",
+    "name": "Tape",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "scissors_small",
+    "name": "Scissors Small",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "stapler",
+    "name": "Stapler",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "calculator",
+    "name": "Calculator",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "scale",
+    "name": "Scale",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "clipboard",
+    "name": "Clipboard",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "calendar",
+    "name": "Calendar",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "alarm_clock",
+    "name": "Alarm Clock",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "desk_lamp",
+    "name": "Desk Lamp",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "table_fan",
+    "name": "Table Fan",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "extension_board",
+    "name": "Extension Board",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "power_bank",
+    "name": "Power Bank",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "battery",
+    "name": "Battery",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "candle",
+    "name": "Candle",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "lighter",
+    "name": "Lighter",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "matchbox",
+    "name": "Matchbox",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "lock",
+    "name": "Lock",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "chain",
+    "name": "Chain",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "rope",
+    "name": "Rope",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "ladder",
+    "name": "Ladder",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "toolbox",
+    "name": "Toolbox",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "hammer",
+    "name": "Hammer",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "screwdriver",
+    "name": "Screwdriver",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "wrench",
+    "name": "Wrench",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "plier",
+    "name": "Plier",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "paint_brush",
+    "name": "Paint Brush",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "camera_lens",
+    "name": "Camera Lens",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "lens_cap",
+    "name": "Lens Cap",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "tripod_mount",
+    "name": "Tripod Mount",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "ring_light",
+    "name": "Ring Light",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "softbox",
+    "name": "Softbox",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "green_screen",
+    "name": "Green Screen",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "backdrop",
+    "name": "Backdrop",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "chair_plastic",
+    "name": "Chair Plastic",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "office_chair",
+    "name": "Office Chair",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "gaming_chair",
+    "name": "Gaming Chair",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "folding_chair",
+    "name": "Folding Chair",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "bench_chair",
+    "name": "Bench Chair",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "dining_chair",
+    "name": "Dining Chair",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "coffee_table",
+    "name": "Coffee Table",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "study_table",
+    "name": "Study Table",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "wardrobe",
+    "name": "Wardrobe",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "cabinet",
+    "name": "Cabinet",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "drawer",
+    "name": "Drawer",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "shelf",
+    "name": "Shelf",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "bookshelf",
+    "name": "Bookshelf",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "shoe_rack",
+    "name": "Shoe Rack",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "refrigerator_door",
+    "name": "Refrigerator Door",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "washing_machine",
+    "name": "Washing Machine",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "dishwasher",
+    "name": "Dishwasher",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "mixer_grinder",
+    "name": "Mixer Grinder",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "juicer",
+    "name": "Juicer",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "kettle",
+    "name": "Kettle",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "pressure_cooker",
+    "name": "Pressure Cooker",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "rice_cooker",
+    "name": "Rice Cooker",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "air_fryer",
+    "name": "Air Fryer",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "toaster_oven",
+    "name": "Toaster Oven",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "iron",
+    "name": "Iron",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "ironing_board",
+    "name": "Ironing Board",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "sewing_machine",
+    "name": "Sewing Machine",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "towel",
+    "name": "Towel",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "handkerchief",
+    "name": "Handkerchief",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "napkin",
+    "name": "Napkin",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "tissue_box",
+    "name": "Tissue Box",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "sanitizer",
+    "name": "Sanitizer",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "spray_bottle",
+    "name": "Spray Bottle",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "shampoo_bottle",
+    "name": "Shampoo Bottle",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "soap_dispenser",
+    "name": "Soap Dispenser",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "toilet_brush",
+    "name": "Toilet Brush",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "plant_leaf",
+    "name": "Plant Leaf",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "flower_vase",
+    "name": "Flower Vase",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "garden_hose",
+    "name": "Garden Hose",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "motorbike_helmet",
+    "name": "Motorbike Helmet",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "car_key",
+    "name": "Car Key",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "license_plate",
+    "name": "License Plate",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "bus_stop_sign",
+    "name": "Bus Stop Sign",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "zebra_crossing",
+    "name": "Zebra Crossing",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "barricade",
+    "name": "Barricade",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "wheelchair",
+    "name": "Wheelchair",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "stroller",
+    "name": "Stroller",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "shopping_cart",
+    "name": "Shopping Cart",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "elevator_button",
+    "name": "Elevator Button",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "atm_machine",
+    "name": "Atm Machine",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "cash_register",
+    "name": "Cash Register",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "qr_code",
+    "name": "Qr Code",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "barcode",
+    "name": "Barcode",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "menu_card",
+    "name": "Menu Card",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "food_tray",
+    "name": "Food Tray",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "coffee_cup",
+    "name": "Coffee Cup",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "tea_cup",
+    "name": "Tea Cup",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "ice_cream",
+    "name": "Ice Cream",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "burger",
+    "name": "Burger",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "chips_packet",
+    "name": "Chips Packet",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "chocolate",
+    "name": "Chocolate",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "biscuit",
+    "name": "Biscuit",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "cereal_box",
+    "name": "Cereal Box",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "milk_carton",
+    "name": "Milk Carton",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "egg_tray",
+    "name": "Egg Tray",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "vegetable_bag",
+    "name": "Vegetable Bag",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "fruit_basket",
+    "name": "Fruit Basket",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "backpack_strap",
+    "name": "Backpack Strap",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "luggage_trolley",
+    "name": "Luggage Trolley",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "suitcase_handle",
+    "name": "Suitcase Handle",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "purse",
+    "name": "Purse",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  },
+  {
+    "id": "handbag_strap",
+    "name": "Handbag Strap",
+    "category": "Extended object lexicon",
+    "detector_mapping": "custom_context_label",
+    "realtime_model_supported": false,
+    "notes": "Database/context label. Requires custom model or contextual approximation for dependable detection."
+  }
+]
